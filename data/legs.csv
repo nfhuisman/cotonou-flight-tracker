@@ -14381,3 +14381,13 @@ checked,route,dir,date,price,currency,airline,kind,via,duration_min,link
 2026-12-16,IST,in,2027-01-23,523,EUR,Turkish Airlines,nonstop,,415,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjMoAWoFEgNJU1RyBRIDQ09PQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
 2026-12-16,IST,in,2027-01-29,651,EUR,Turkish Airlines,nonstop,,415,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjkoAWoFEgNJU1RyBRIDQ09PQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
 2026-12-16,IST,in,2027-02-01,651,EUR,Turkish Airlines,nonstop,,415,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDEoAWoFEgNJU1RyBRIDQ09PQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-18,ABJ,out,2027-01-05,573,EUR,Air Cote D'Ivoire,nonstop,,85,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDUoAWoFEgNDT09yBRIDQUJKQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-18,ABJ,out,2027-01-08,285,EUR,Air Senegal,nonstop,,90,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDgoAWoFEgNDT09yBRIDQUJKQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-18,ABJ,out,2027-01-14,435,EUR,Air Cote D'Ivoire,nonstop,,85,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMTQoAWoFEgNDT09yBRIDQUJKQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-18,ABJ,out,2027-02-04,346,EUR,Air Cote D'Ivoire,nonstop,,85,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDQoAWoFEgNDT09yBRIDQUJKQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-18,ABJ,out,2027-02-10,285,EUR,Air Senegal,nonstop,,90,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTAoAWoFEgNDT09yBRIDQUJKQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-18,ABJ,out,2027-02-16,346,EUR,Air Cote D'Ivoire,nonstop,,85,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTYoAWoFEgNDT09yBRIDQUJKQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-18,ABJ,out,2027-02-22,285,EUR,Air Senegal,nonstop,,90,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjIoAWoFEgNDT09yBRIDQUJKQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-18,ABJ,out,2027-02-25,346,EUR,Air Cote D'Ivoire,nonstop,,85,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjUoAWoFEgNDT09yBRIDQUJKQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-18,ABJ,in,2027-01-08,185,EUR,Air Senegal,nonstop,,90,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDgoAWoFEgNBQkpyBRIDQ09PQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-18,ABJ,in,2027-02-01,185,EUR,Air Senegal,nonstop,,90,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDEoAWoFEgNBQkpyBRIDQ09PQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
