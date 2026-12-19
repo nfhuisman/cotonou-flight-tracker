@@ -14391,3 +14391,11 @@ checked,route,dir,date,price,currency,airline,kind,via,duration_min,link
 2026-12-18,ABJ,out,2027-02-25,346,EUR,Air Cote D'Ivoire,nonstop,,85,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjUoAWoFEgNDT09yBRIDQUJKQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
 2026-12-18,ABJ,in,2027-01-08,185,EUR,Air Senegal,nonstop,,90,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDgoAWoFEgNBQkpyBRIDQ09PQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
 2026-12-18,ABJ,in,2027-02-01,185,EUR,Air Senegal,nonstop,,90,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDEoAWoFEgNBQkpyBRIDQ09PQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-19,BRU,in,2027-02-28,730,EUR,Brussels Airlines,nonstop,,400,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjgoAWoFEgNCUlVyBRIDQ09PQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-19,DSS,out,2027-01-17,384,EUR,Air Senegal,same-plane,ABJ,265,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMTcoAWoFEgNDT09yBRIDRFNTQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-19,DSS,in,2027-01-11,350,EUR,Air Senegal,same-plane,ABJ,265,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMTEoAWoFEgNEU1NyBRIDQ09PQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-19,DSS,in,2027-02-01,319,EUR,Air Senegal,same-plane,ABJ,265,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDEoAWoFEgNEU1NyBRIDQ09PQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-19,IST,out,2026-12-30,688,EUR,Turkish Airlines,same-plane,ABJ,505,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjYtMTItMzAoAWoFEgNDT09yBRIDSVNUQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-19,IST,out,2027-01-11,724,EUR,Turkish Airlines,same-plane,ABJ,525,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMTEoAWoFEgNDT09yBRIDSVNUQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-19,IST,out,2027-02-13,688,EUR,Turkish Airlines,same-plane,ABJ,505,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTMoAWoFEgNDT09yBRIDSVNUQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-19,IST,in,2027-01-20,654,EUR,Turkish Airlines,nonstop,,415,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjAoAWoFEgNJU1RyBRIDQ09PQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
