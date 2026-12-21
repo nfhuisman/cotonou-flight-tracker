@@ -14400,3 +14400,6 @@ checked,route,dir,date,price,currency,airline,kind,via,duration_min,link
 2026-12-19,IST,out,2027-02-13,688,EUR,Turkish Airlines,same-plane,ABJ,505,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTMoAWoFEgNDT09yBRIDSVNUQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
 2026-12-19,IST,in,2027-01-20,654,EUR,Turkish Airlines,nonstop,,415,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjAoAWoFEgNJU1RyBRIDQ09PQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
 2026-12-20,ABJ,out,2027-01-20,285,EUR,Air Senegal,nonstop,,90,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMjAoAWoFEgNDT09yBRIDQUJKQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-21,BRU,out,2027-05-02,631,EUR,Brussels Airlines,same-plane,ACC,465,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMDIoAWoFEgNDT09yBRIDQlJVQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-21,BRU,in,2027-02-07,730,EUR,Brussels Airlines,nonstop,,400,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDcoAWoFEgNCUlVyBRIDQ09PQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-21,BRU,in,2027-04-11,730,EUR,Brussels Airlines,nonstop,,405,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDQtMTEoAWoFEgNCUlVyBRIDQ09PQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
