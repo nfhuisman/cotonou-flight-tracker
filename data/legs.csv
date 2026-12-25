@@ -14403,3 +14403,8 @@ checked,route,dir,date,price,currency,airline,kind,via,duration_min,link
 2026-12-21,BRU,out,2027-05-02,631,EUR,Brussels Airlines,same-plane,ACC,465,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMDIoAWoFEgNDT09yBRIDQlJVQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
 2026-12-21,BRU,in,2027-02-07,730,EUR,Brussels Airlines,nonstop,,400,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDcoAWoFEgNCUlVyBRIDQ09PQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
 2026-12-21,BRU,in,2027-04-11,730,EUR,Brussels Airlines,nonstop,,405,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDQtMTEoAWoFEgNCUlVyBRIDQ09PQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-25,BRU,out,2027-05-20,630,EUR,Brussels Airlines,same-plane,ACC,465,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDUtMjAoAWoFEgNDT09yBRIDQlJVQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-25,CMN,out,2027-01-02,570,EUR,Royal Air Maroc,nonstop,,270,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDEtMDIoAWoFEgNDT09yBRIDQ01OQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-25,CMN,out,2027-03-15,443,EUR,Royal Air Maroc,nonstop,,270,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMTUoAWoFEgNDT09yBRIDQ01OQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-25,CMN,in,2027-02-10,437,EUR,Royal Air Maroc,nonstop,,270,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTAoAWoFEgNDTU5yBRIDQ09PQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2026-12-25,IST,out,2027-02-01,685,EUR,Turkish Airlines,same-plane,ABJ,505,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDEoAWoFEgNDT09yBRIDSVNUQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
