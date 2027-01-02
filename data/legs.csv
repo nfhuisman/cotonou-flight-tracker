@@ -14409,3 +14409,4 @@ checked,route,dir,date,price,currency,airline,kind,via,duration_min,link
 2026-12-25,CMN,in,2027-02-10,437,EUR,Royal Air Maroc,nonstop,,270,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMTAoAWoFEgNDTU5yBRIDQ09PQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
 2026-12-25,IST,out,2027-02-01,685,EUR,Turkish Airlines,same-plane,ABJ,505,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMDEoAWoFEgNDT09yBRIDSVNUQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
 2026-12-27,CMN,out,2027-03-27,443,EUR,Royal Air Maroc,nonstop,,270,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjcoAWoFEgNDT09yBRIDQ01OQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
+2027-01-02,DSS,out,2027-02-22,355,EUR,Air Senegal,same-plane,ABJ,265,https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDItMjIoAWoFEgNDT09yBRIDRFNTQgEBSAGYAQI=&tfu=EgQIABABIgA&hl=en&curr=EUR
